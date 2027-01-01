@@ -13,7 +13,7 @@
 | 规划 | 1 目标对齐 | 需求含糊，或做错代价大 | 目标与边界落成书面文档（SPEC / PLAN） |
 | 规划 | 2 极限目标 | 目标清楚，微调不够 | 报前后实测数字，考卷独立不许改 |
 | 规划 | 3 快速发散 | 自己也说不清想要什么 | 3 版思路相反的草图供你挑 |
-| 验证 | 4 交叉制衡 | 重要产出定稿，或前提站不住 | 异源匿名盲审，藏好立场挑致命问题 |
+| 验证 | 4 分工制衡 | 复杂活拆分、重要定稿或前提站不住 | 主脑/子窗口隔离，异源盲审戴黑帽找漏洞 |
 | 验证 | 5 实证闭环 | 每次说「完成」之前 | 附刚产生的原始证据（含非代码读回核对） |
 | 进化 | 6 奥卡姆剃刀 | 加规则、越补越乱、换新模型 | 目录极简+进度外置，删规则有原文依据 |
 | 进化 | 7 系统复利 | 大活做完、踩了结构性坑 | 防错已生效，交互 HTML 或口述讲清因果 |
@@ -81,7 +81,7 @@ It rests on two facts: attention always sums to 1, and a human always owns the c
 | Plan | 1 Align the goal | Goal, non-goals and success test are written to a spec/plan doc and agreed |
 | Plan | 2 Set an extreme target | Before/after numbers measured; tests/rubrics locked in a separate file |
 | Plan | 3 Diverge fast | Picked from 3 contrasting sketches whose claims conflict |
-| Verify | 4 Cross-check | Anonymous blind review (no author/stance hints) names the most serious flaws |
+| Verify | 4 Divide & balance | Main brain/sub-window split; blind cross-model devil's advocate names top 3 flaws |
 | Verify | 5 Close the loop with evidence | Fresh raw proof attached (including reading back non-code deliverables) |
 | Evolve | 6 Occam's razor | Minimal index + externalized progress file; every deleted rule has evidence |
 | Evolve | 7 Compound the system | A working guard is in place, explained via interactive HTML or own words |
