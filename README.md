@@ -55,10 +55,6 @@ git clone https://github.com/DaWuWizard/evergreen-ai-collab ~/.agents/skills/eve
 
 把同一段正文贴进 ChatGPT 的自定义指令，或直接发在对话开头。正文不到 1600 字符。没有文件可写时，它会给你三行复盘，自己存起来就行。
 
-**方式四：下载压缩包（打不开 GitHub 时）**
-
-在《伴读手册》里下载 `evergreen-ai-collab-skill.zip`，解压得到 `evergreen-ai-collab` 文件夹，整个放进 `~/.claude/skills/`（Claude Code）或 `~/.agents/skills/`（Codex、Cursor、Pi 等）。
-
 ## 怎么用
 
 平时照常说话，遇到这四种关口它会自己出现：需求模糊或大活刚启动、要优化重构、重要产出要定稿、收尾复盘或换了新模型。写标语、起名字这类没给方向的短活也算第一种，它会先给几版让你挑；只想要一句现成的，直接说「给一版就行」。也可以点名叫它：
