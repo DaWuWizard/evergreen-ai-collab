@@ -2,6 +2,9 @@
 
 **一个二十多行的 AI 协作 Skill：不教模型怎么干活，只替你看住模型替不了的事。**
 
+> 📖 **完整中文《伴读手册》（含高星 Skill 清单、实战案例与论文原链）→ https://my.feishu.cn/docx/TZCydisDhoEtS7xh8DUc8OcRn1f**
+> 每期视频的完整文字稿、配套伴读与后续更新动态都在同名微信公众号：大巫 Wizard。
+
 [English](#english)
 
 它是文章《永不过时的 7 条 AI 协作心法》的可执行版，作者大巫。编程、写作、调研、做决定都能用。
@@ -13,7 +16,7 @@
 | 规划 | 1 目标对齐 | 需求含糊，或做错代价大 | 目标与边界落成书面文档（SPEC / PLAN） |
 | 规划 | 2 极限目标 | 目标清楚，微调不够 | 报前后实测数字，考卷独立不许改 |
 | 规划 | 3 快速发散 | 自己也说不清想要什么 | 3 版思路相反的草图供你挑 |
-| 验证 | 4 分工制衡 | 复杂活拆分、重要定稿或前提站不住 | 主脑/子窗口隔离，异源盲审戴黑帽找漏洞 |
+| 验证 | 4 分工制衡 | 复杂活拆分、重要定稿或前提站不住 | 大脑/工人窗口隔离，异源盲审戴黑帽找漏洞 |
 | 验证 | 5 实证闭环 | 每次说「完成」之前 | 附刚产生的原始证据（含非代码读回核对） |
 | 进化 | 6 奥卡姆剃刀 | 加规则、越补越乱、换新模型 | 目录极简+进度外置，删规则有原文依据 |
 | 进化 | 7 系统复利 | 大活做完、踩了结构性坑 | 防错已生效，交互 HTML 或口述讲清因果 |
@@ -52,6 +55,10 @@ git clone https://github.com/DaWuWizard/evergreen-ai-collab ~/.agents/skills/eve
 
 把同一段正文贴进 ChatGPT 的自定义指令，或直接发在对话开头。正文不到 1600 字符。没有文件可写时，它会给你三行复盘，自己存起来就行。
 
+**方式四：下载压缩包（打不开 GitHub 时）**
+
+在《伴读手册》里下载 `evergreen-ai-collab-skill.zip`，解压得到 `evergreen-ai-collab` 文件夹，整个放进 `~/.claude/skills/`（Claude Code）或 `~/.agents/skills/`（Codex、Cursor、Pi 等）。
+
 ## 怎么用
 
 平时照常说话，遇到这四种关口它会自己出现：需求模糊或大活刚启动、要优化重构、重要产出要定稿、收尾复盘或换了新模型。写标语、起名字这类没给方向的短活也算第一种，它会先给几版让你挑；只想要一句现成的，直接说「给一版就行」。也可以点名叫它：
@@ -81,7 +88,7 @@ It rests on two facts: attention always sums to 1, and a human always owns the c
 | Plan | 1 Align the goal | Goal, non-goals and success test are written to a spec/plan doc and agreed |
 | Plan | 2 Set an extreme target | Before/after numbers measured; tests/rubrics locked in a separate file |
 | Plan | 3 Diverge fast | Picked from 3 contrasting sketches whose claims conflict |
-| Verify | 4 Divide & balance | Main brain/sub-window split; blind cross-model devil's advocate names top 3 flaws |
+| Verify | 4 Divide & balance | Brain/worker window split; blind cross-model devil's advocate names top 3 flaws |
 | Verify | 5 Close the loop with evidence | Fresh raw proof attached (including reading back non-code deliverables) |
 | Evolve | 6 Occam's razor | Minimal index + externalized progress file; every deleted rule has evidence |
 | Evolve | 7 Compound the system | A working guard is in place, explained via interactive HTML or own words |
