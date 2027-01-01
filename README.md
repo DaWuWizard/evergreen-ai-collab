@@ -10,13 +10,13 @@
 
 | 阶段 | 心法 | 什么时候用 | 做到什么才算数 |
 |---|---|---|---|
-| 规划 | 1 目标对齐 | 需求含糊，或做错代价大 | 写清做成什么、不做什么、怎么算成 |
-| 规划 | 2 极限目标 | 目标清楚，微调不够 | 报前后实测数字，红线都没破 |
-| 规划 | 3 快速发散 | 自己也说不清想要什么 | 2–3 个主张互相冲突的样板供你挑 |
-| 验证 | 4 交叉制衡 | 重要产出定稿，或前提站不住 | 没参与的一方挑出最致命的问题 |
-| 验证 | 5 实证闭环 | 每次说「完成」之前 | 附上刚产生的证据，没验证的写明 |
-| 进化 | 6 奥卡姆剃刀 | 加规则、越补越乱、换新模型 | 删掉的原文列出来了，凭什么删有依据 |
-| 进化 | 7 系统复利 | 大活做完、踩了结构性坑 | 防错已生效，你能自己讲清因果 |
+| 规划 | 1 目标对齐 | 需求含糊，或做错代价大 | 目标与边界落成书面文档（SPEC / PLAN） |
+| 规划 | 2 极限目标 | 目标清楚，微调不够 | 报前后实测数字，考卷独立不许改 |
+| 规划 | 3 快速发散 | 自己也说不清想要什么 | 3 版思路相反的草图供你挑 |
+| 验证 | 4 交叉制衡 | 重要产出定稿，或前提站不住 | 异源匿名盲审，藏好立场挑致命问题 |
+| 验证 | 5 实证闭环 | 每次说「完成」之前 | 附刚产生的原始证据（含非代码读回核对） |
+| 进化 | 6 奥卡姆剃刀 | 加规则、越补越乱、换新模型 | 目录极简+进度外置，删规则有原文依据 |
+| 进化 | 7 系统复利 | 大活做完、踩了结构性坑 | 防错已生效，交互 HTML 或口述讲清因果 |
 
 它不会每次把七条走一遍。目标清楚、又有测试或一条命令能验对错的活，它让模型直接干，自己不介入；大活才挑一两条用足。
 
@@ -50,7 +50,7 @@ git clone https://github.com/DaWuWizard/evergreen-ai-collab ~/.agents/skills/eve
 
 **方式三：普通聊天**
 
-把同一段正文贴进 ChatGPT 的自定义指令，或直接发在对话开头。正文不到 1500 字符。没有文件可写时，它会给你三行复盘，自己存起来就行。
+把同一段正文贴进 ChatGPT 的自定义指令，或直接发在对话开头。正文不到 1600 字符。没有文件可写时，它会给你三行复盘，自己存起来就行。
 
 ## 怎么用
 
@@ -78,13 +78,13 @@ It rests on two facts: attention always sums to 1, and a human always owns the c
 
 | Phase | Principle | Done when |
 |---|---|---|
-| Plan | 1 Align the goal | Goal, non-goals and success test are written down and agreed |
-| Plan | 2 Set an extreme target | Before/after numbers are measured and no red line is broken |
-| Plan | 3 Diverge fast | You have picked from 2–3 samples whose claims conflict |
-| Verify | 4 Cross-check | Someone who didn't write it has named the most serious flaws |
-| Verify | 5 Close the loop with evidence | Fresh proof is attached and anything untested is labelled |
-| Evolve | 6 Occam's razor | Every deleted rule is listed with the evidence for cutting it |
-| Evolve | 7 Compound the system | A working guard is in place and you can explain the cause yourself |
+| Plan | 1 Align the goal | Goal, non-goals and success test are written to a spec/plan doc and agreed |
+| Plan | 2 Set an extreme target | Before/after numbers measured; tests/rubrics locked in a separate file |
+| Plan | 3 Diverge fast | Picked from 3 contrasting sketches whose claims conflict |
+| Verify | 4 Cross-check | Anonymous blind review (no author/stance hints) names the most serious flaws |
+| Verify | 5 Close the loop with evidence | Fresh raw proof attached (including reading back non-code deliverables) |
+| Evolve | 6 Occam's razor | Minimal index + externalized progress file; every deleted rule has evidence |
+| Evolve | 7 Compound the system | A working guard is in place, explained via interactive HTML or own words |
 
 It picks one or two principles per task. When the goal is clear and a test or one command can check the result, it tells the model to just do the work. Project lessons go into the repository's rules file, general ones into your user-level memory file: one place, never both, never a new store.
 
